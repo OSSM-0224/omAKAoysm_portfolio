@@ -300,33 +300,6 @@ export const PROJECTS: Project[] = [
     ],
   },
   {
-    id: "child-dreams-foundation",
-    index: "08",
-    title: "Child Dream's Social Foundation",
-    subtitle: "NGO Digital Transformation & Donation Trust Portal",
-    category: "UI/UX & Creative",
-    filterCategories: ["UI/UX", "Client"],
-    role: "Frontend & UI/UX Specialist",
-    duration: "Pro Bono / In Development",
-    description:
-      "Ongoing website redesign focused on donor credibility, transparent impact reports, recurring micro-donations, and SEO reach.",
-    longDescription:
-      "Currently in development: the outdated NGO web presence is being rebuilt into an empathetic, high-converting digital platform. Planned highlights include transparent spending disclosures, photo journals of field missions, automated 80G tax receipt generation, and seamless donation gateways.",
-    tags: ["React", "TailwindCSS", "Razorpay", "Vite", "Framer Motion", "SEO"],
-    features: [
-      "Transparent campaign financial breakdown and impact counter",
-      "One-click automated 80G tax receipt PDF generation",
-      "Optimized mobile donation flow with UPI and card integration",
-      "Accessibility-first layout compliant with WCAG AA guidelines",
-    ],
-    metrics: ["In Development", "Donation Flow In Progress", "NGO Concept"],
-    liveUrl: "#",
-    // No public repo for this build yet.
-    githubUrl: "",
-    accentColor: "#ff7900",
-    status: "In Development",
-  },
-  {
     id: "unique-dental-care",
     index: "09",
     title: "Unique Dental Care",
