@@ -11,7 +11,6 @@ Core Work:
 - Amrutam Pharma ERP & Tele-Health: React Native suite with video consultations and secure wallets.
 - EmergencyApp Safety & SOS: native Android safety app with live location beacons.
 - Multi-Sport Fixtures Platform: live tournament management and scoring for DSO Navi Mumbai.
-- Child Dream's Social Foundation: NGO digital transformation and donation portal (in development).
 - Unique Dental Care: live multi-speciality clinic platform at uniquedentalcareclinic.com.
 - Dr Patil Advance Clinic: orthodontic clinic platform (in development).
 - Society Management App: residential society ERP and security suite (demo live, final polish in progress).
