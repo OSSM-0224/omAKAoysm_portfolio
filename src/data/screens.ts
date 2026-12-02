@@ -3,7 +3,7 @@ export interface MobileApp {
   name: string;
   shortName: string;
   tagline: string;
-  platform: 'Google Play & Android' | 'React Native 0.82' | 'Native Android (Java)';
+  platform: 'Google Play & Android' | 'React Native 0.82' | 'Native Android (Java)' | 'Flutter (Dart)';
   badgeText: string;
   downloads?: string;
   description: string;
@@ -98,5 +98,34 @@ export const MOBILE_APPS: MobileApp[] = [
     screenshots: ['/screens/sos_home_page.webp'],
     githubUrl: 'https://github.com/OSSM-0224/Emergency_App',
     accentColor: '#ff3b00',
+  },
+  {
+    id: 'momoapp',
+    name: 'MomoApp — Restaurant Ordering & KDS',
+    shortName: 'MomoApp',
+    tagline: 'Real-time Table Ordering & Kitchen Display System',
+    platform: 'Flutter (Dart)',
+    badgeText: 'FLUTTER · FIREBASE REALTIME · KDS',
+    downloads: 'Cross-Platform Build',
+    description:
+      'Flutter application for restaurant waitstaff and kitchen teams. Waiters select tables, build orders, and submit them instantly, while the kitchen tracks live tickets on a responsive Kitchen Display System backed by Firebase Realtime Database.',
+    highlights: [
+      'Live 12-table floor grid with real-time status updates',
+      'Menu filtering, cart flow, and one-tap order submission to Firebase',
+      'Kitchen Display System with active/served tabs and item-level checks',
+      'Local notifications for order-ready and served status changes',
+      'Offline-friendly kitchen data sync with Firebase keepSynced caching',
+    ],
+    tech: [
+      'Flutter',
+      'Dart',
+      'Firebase Realtime Database',
+      'Firebase Auth',
+      'Local Notifications',
+      'Shared Preferences',
+    ],
+    screenshots: ['/screens/momo/table-selection.jpeg'],
+    githubUrl: 'https://github.com/OSSM-0224/momoapp',
+    accentColor: '#ff7900',
   },
 ];

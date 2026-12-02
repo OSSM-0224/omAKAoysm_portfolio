@@ -1,7 +1,7 @@
-import React, { useRef, useState } from 'react';
-import { motion } from 'framer-motion';
-import { MOBILE_APPS } from '../data/screens';
-import { DeferredPhone3D } from '../components/three/DeferredPhone3D';
+import React, { useRef, useState } from "react";
+import { motion } from "framer-motion";
+import { MOBILE_APPS } from "../data/screens";
+import { DeferredPhone3D } from "../components/three/DeferredPhone3D";
 import {
   ArrowUpRight,
   Download,
@@ -9,11 +9,11 @@ import {
   ShieldCheck,
   Smartphone,
   Sparkles,
-} from 'lucide-react';
+} from "lucide-react";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 
-const indexLabel = (index: number) => String(index + 1).padStart(2, '0');
+const indexLabel = (index: number) => String(index + 1).padStart(2, "0");
 
 const CSS = `
 .mobile-display {
@@ -113,22 +113,19 @@ export const MobileAppsSection: React.FC = () => {
     event: React.KeyboardEvent<HTMLButtonElement>,
     index: number,
   ) => {
-    if (event.key === 'ArrowRight' || event.key === 'ArrowDown') {
+    if (event.key === "ArrowRight" || event.key === "ArrowDown") {
       event.preventDefault();
       selectTab((index + 1) % MOBILE_APPS.length, true);
     }
-    if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') {
+    if (event.key === "ArrowLeft" || event.key === "ArrowUp") {
       event.preventDefault();
-      selectTab(
-        (index - 1 + MOBILE_APPS.length) % MOBILE_APPS.length,
-        true,
-      );
+      selectTab((index - 1 + MOBILE_APPS.length) % MOBILE_APPS.length, true);
     }
-    if (event.key === 'Home') {
+    if (event.key === "Home") {
       event.preventDefault();
       selectTab(0, true);
     }
-    if (event.key === 'End') {
+    if (event.key === "End") {
       event.preventDefault();
       selectTab(MOBILE_APPS.length - 1, true);
     }
@@ -173,7 +170,7 @@ export const MobileAppsSection: React.FC = () => {
             >
               Native Android
               <br />
-              <span className="text-[#ff5500]">&amp;</span> React Native
+              <span className="text-[#ff5500]">&amp;</span> Flutter / RN
               <br />
               <span className="mobile-outline">Production</span>
             </h2>
@@ -223,15 +220,15 @@ export const MobileAppsSection: React.FC = () => {
                 onKeyDown={(event) => handleTabKeyDown(event, index)}
                 className={`group relative flex items-start gap-4 px-1 py-5 text-left outline-none transition-colors duration-300 focus-visible:bg-white/[0.03] sm:px-5 ${
                   index > 0
-                    ? 'border-t border-white/10 sm:border-l sm:border-t-0'
-                    : ''
-                } ${selected ? 'bg-[#ff5500]/[0.06]' : 'hover:bg-white/[0.02]'}`}
+                    ? "border-t border-white/10 sm:border-l sm:border-t-0"
+                    : ""
+                } ${selected ? "bg-[#ff5500]/[0.06]" : "hover:bg-white/[0.02]"}`}
               >
                 <span
                   className={`mobile-display mt-0.5 text-2xl leading-none transition-colors sm:text-3xl ${
                     selected
-                      ? 'text-[#ff5500]'
-                      : 'text-[#423b35] group-hover:text-[#8f7967]'
+                      ? "text-[#ff5500]"
+                      : "text-[#423b35] group-hover:text-[#8f7967]"
                   }`}
                 >
                   {indexLabel(index)}
@@ -240,8 +237,8 @@ export const MobileAppsSection: React.FC = () => {
                   <span
                     className={`block truncate font-display text-sm font-bold tracking-tight transition-colors lg:text-base ${
                       selected
-                        ? 'text-white'
-                        : 'text-[#a89f95] group-hover:text-white'
+                        ? "text-white"
+                        : "text-[#a89f95] group-hover:text-white"
                     }`}
                   >
                     {app.shortName}
@@ -254,8 +251,8 @@ export const MobileAppsSection: React.FC = () => {
                   aria-hidden="true"
                   className={`absolute inset-x-0 bottom-0 h-px origin-left bg-[#ff5500] transition-transform duration-500 ${
                     selected
-                      ? 'scale-x-100'
-                      : 'scale-x-0 group-hover:scale-x-50'
+                      ? "scale-x-100"
+                      : "scale-x-0 group-hover:scale-x-50"
                   }`}
                 />
               </button>
@@ -403,7 +400,7 @@ export const MobileAppsSection: React.FC = () => {
                     Distribution
                   </div>
                   <div className="mt-1.5 font-mono text-[10px] leading-relaxed text-[#d4ccc1]">
-                    {activeApp.downloads ?? 'Production build'}
+                    {activeApp.downloads ?? "Production build"}
                   </div>
                 </div>
                 <div className="py-3 sm:px-4">
@@ -430,7 +427,7 @@ export const MobileAppsSection: React.FC = () => {
                     Engineering specifications
                   </span>
                   <span className="text-[#6f675e]">
-                    {String(activeApp.highlights.length).padStart(2, '0')}{' '}
+                    {String(activeApp.highlights.length).padStart(2, "0")}{" "}
                     entries
                   </span>
                 </div>
@@ -441,7 +438,7 @@ export const MobileAppsSection: React.FC = () => {
                       className="group flex items-start gap-4 border-b border-white/[0.07] py-3 transition-colors hover:bg-white/[0.02]"
                     >
                       <span className="mt-0.5 shrink-0 font-mono text-[9px] text-[#ff5500]">
-                        {String(index + 1).padStart(2, '0')}
+                        {String(index + 1).padStart(2, "0")}
                       </span>
                       <span className="text-[13px] leading-relaxed text-[#c7beb3] transition-colors group-hover:text-white">
                         {highlight}
@@ -507,7 +504,7 @@ export const MobileAppsSection: React.FC = () => {
         <div className="mt-16 flex flex-col gap-4 border-t border-white/10 pt-5 font-mono text-[9px] uppercase tracking-[0.2em] text-[#6f675e] sm:flex-row sm:items-center sm:justify-between">
           <span className="flex items-center gap-2 text-[#a9a095]">
             <Smartphone className="h-3.5 w-3.5 text-[#ff5500]" />
-            Native builds / React Native / Java
+            Native builds / Flutter / React Native / Java
           </span>
           <span>Google Play release / 3D showcase / Live telemetry</span>
         </div>
