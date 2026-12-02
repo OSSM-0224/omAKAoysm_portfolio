@@ -96,6 +96,17 @@ export const PROJECTS: Project[] = [
     used: ["react", "vite", "tailwind", "redux"],
   },
   {
+    id: "momoapp",
+    short: "MomoApp",
+    name: "MomoApp — Restaurant Ordering & KDS",
+    kind: "mobile",
+    blurb:
+      "Real-time table ordering and kitchen display system built with Flutter and Firebase.",
+    href: "https://github.com/OSSM-0224/momoapp",
+    core: ["flutter", "firebase"],
+    used: [],
+  },
+  {
     id: "bidarena",
     short: "BidArena",
     name: "BidArena",
