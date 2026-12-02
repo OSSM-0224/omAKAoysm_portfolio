@@ -143,16 +143,6 @@ export const PROJECTS: Project[] = [
     used: ["react", "node", "redux"], // confirm
   },
   {
-    id: "childdream",
-    short: "Child Dream",
-    name: "Child Dream's Social Foundation",
-    kind: "web",
-    blurb:
-      "Redesign of an NGO site focused on trust and donations — in development.",
-    core: [],
-    used: ["react", "tailwind", "gsap", "ts", "vite"], // confirm
-  },
-  {
     id: "unique",
     short: "Unique Dental",
     name: "Unique Dental Care",
