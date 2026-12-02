@@ -35,6 +35,7 @@ export const GROUPS = [
 
 export const SKILLS: Skill[] = [
   { id: "react-native", name: "React Native", group: "mobile" },
+  { id: "flutter", name: "Flutter", group: "mobile" },
   { id: "android", name: "Android (Java)", group: "mobile" },
   { id: "zego", name: "Zego Cloud calls", group: "mobile" },
   { id: "maps", name: "Google Maps SDK", group: "mobile" },
@@ -196,7 +197,6 @@ export const TOOLBOX = [
   "Docker",
   "Redis",
   "AWS ECS",
-  "Flutter",
   "Figma",
   "CorelDRAW",
 ];
