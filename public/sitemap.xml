@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://om-aka-oysm-portfolio.vercel.app/</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://om-aka-oysm-portfolio.vercel.app/om-portrait-cutout.webp</image:loc>
-      <image:title>Om (OYSM) — Full-Stack Web &amp; Mobile Developer</image:title>
-      <image:caption>Portrait of Om (OYSM), full-stack web and mobile app developer.</image:caption>
+      <image:title>Om Mhatre (OM / OYSM) — Full-Stack Web &amp; Mobile Developer</image:title>
+      <image:caption>Portrait of Om Mhatre (OM / OYSM), full-stack engineer for web, mobile and AI.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://om-aka-oysm-portfolio.vercel.app/web_screens/ccms_page.webp</image:loc>
