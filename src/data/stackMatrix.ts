@@ -90,7 +90,7 @@ export const PROJECTS: Project[] = [
     kind: "mobile",
     blurb:
       "One-tap SOS, live GPS tracking and offline first aid. Native Android.",
-    href: "https://github.com/ommhatre/EmergencyApp",
+    href: "https://github.com/OSSM-0224/Emergency_App",
     core: ["android", "firebase", "maps", "vercel"],
     used: ["react", "vite", "tailwind", "redux"],
   },

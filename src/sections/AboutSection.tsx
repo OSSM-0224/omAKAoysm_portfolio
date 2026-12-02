@@ -1,59 +1,94 @@
 import React, { useState, useEffect, useRef } from "react";
 import { Terminal, ShieldCheck, Zap, Smartphone } from "lucide-react";
 
-const BIO_WORDS = [
-  "I",
-  "am",
-  "OM",
-  "(OYSM),",
-  "a",
-  "full-stack",
-  "web",
-  "developer",
-  "and",
-  "mobile",
-  "app",
-  "engineer.",
-  "I",
-  "cut",
-  "my",
-  "teeth",
-  "in",
-  "mobile",
-  "app",
-  "engineering",
-  "at",
-  "Tech",
-  "Vyassa,",
-  "shipping",
-  "production",
-  "apps",
-  "to",
-  "the",
-  "Google",
-  "Play",
-  "Store.",
-  "Today,",
-  "I",
-  "build",
-  "high-concurrency",
-  "real-time",
-  "platforms,",
-  "bespoke",
-  "client",
-  "websites,",
-  "and",
-  "native",
-  "mobile",
-  "solutions",
-  "that",
-  "combine",
-  "strict",
-  "architecture",
-  "with",
-  "award-grade",
-  "feel.",
+const BIO_PARAGRAPHS: string[][] = [
+  [
+    "I'm",
+    "Om",
+    "(OYSM),",
+    "a",
+    "full-stack",
+    "engineer",
+    "who",
+    "owns",
+    "products",
+    "end",
+    "to",
+    "end:",
+    "architecture,",
+    "data",
+    "modelling,",
+    "UI,",
+    "APIs",
+    "and",
+    "release.",
+    "I",
+    "started",
+    "in",
+    "mobile,",
+    "shipping",
+    "an",
+    "Android",
+    "app",
+    "to",
+    "the",
+    "Google",
+    "Play",
+    "Store,",
+    "and",
+    "today",
+    "I",
+    "build",
+    "real-time",
+    "sports",
+    "platforms,",
+    "encrypted",
+    "tele-health",
+    "apps,",
+    "AI-powered",
+    "retrieval",
+    "systems",
+    "and",
+    "bespoke",
+    "client",
+    "websites.",
+  ],
+  [
+    "My",
+    "rule",
+    "is",
+    "simple:",
+    "strict",
+    "architecture",
+    "underneath,",
+    "an",
+    "award-grade",
+    "feel",
+    "on",
+    "top.",
+  ],
 ];
+
+const BIO_TOTAL_WORDS = BIO_PARAGRAPHS.reduce(
+  (total, words) => total + words.length,
+  0,
+);
+
+const BIO_PARAGRAPH_STARTS = BIO_PARAGRAPHS.map((_, paragraphIndex) =>
+  BIO_PARAGRAPHS.slice(0, paragraphIndex).reduce(
+    (total, words) => total + words.length,
+    0,
+  ),
+);
+
+/** Words that carry the story get the accent colour once lit. */
+const isAccentWord = (word: string) =>
+  word.includes("Om") ||
+  word.includes("OYSM") ||
+  word.includes("Google") ||
+  word.includes("Play") ||
+  word.includes("AI") ||
+  word.includes("award-grade");
 
 export const AboutSection: React.FC = () => {
   const sectionRef = useRef<HTMLElement | null>(null);
@@ -80,7 +115,7 @@ export const AboutSection: React.FC = () => {
   }, []);
 
   const highlightedWordCount = Math.floor(
-    scrollProgress * (BIO_WORDS.length + 5),
+    scrollProgress * (BIO_TOTAL_WORDS + 5),
   );
 
   return (
@@ -98,7 +133,7 @@ export const AboutSection: React.FC = () => {
               <span>02. ARCHITECT PROFILE &amp; TRAJECTORY</span>
             </div>
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold font-display text-white">
-              Web &amp; Mobile Engineer
+              Full-Stack Engineer — Web, Mobile &amp; AI
             </h2>
           </div>
           <div className="font-mono text-xs text-[#737069]">
@@ -107,30 +142,30 @@ export const AboutSection: React.FC = () => {
         </div>
 
         {/* Scroll-Reveal Illuminated Bio */}
-        <div className="max-w-5xl">
-          <p className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-display font-medium leading-[1.3] tracking-tight">
-            {BIO_WORDS.map((word, idx) => {
-              const isLit = idx < highlightedWordCount;
-              const isAccent =
-                isLit &&
-                (word.includes("OM") ||
-                  word.includes("Tech") ||
-                  word.includes("Vyassa") ||
-                  word.includes("Google") ||
-                  word.includes("Play") ||
-                  word.includes("award-grade"));
-              return (
-                <span
-                  key={idx}
-                  className={`inline-block mr-2.5 transition-colors duration-200 ${
-                    isLit ? "text-white" : "text-[#363430]"
-                  } ${isAccent ? "text-[#ff7900] font-bold text-glow-orange" : ""}`}
-                >
-                  {word}
-                </span>
-              );
-            })}
-          </p>
+        <div className="max-w-5xl space-y-8">
+          {BIO_PARAGRAPHS.map((words, paragraphIndex) => (
+            <p
+              key={paragraphIndex}
+              className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-display font-medium leading-[1.3] tracking-tight"
+            >
+              {words.map((word, wordIndex) => {
+                const idx =
+                  BIO_PARAGRAPH_STARTS[paragraphIndex] + wordIndex;
+                const isLit = idx < highlightedWordCount;
+                const isAccent = isLit && isAccentWord(word);
+                return (
+                  <span
+                    key={idx}
+                    className={`inline-block mr-2.5 transition-colors duration-200 ${
+                      isLit ? "text-white" : "text-[#363430]"
+                    } ${isAccent ? "text-[#ff7900] font-bold text-glow-orange" : ""}`}
+                  >
+                    {word}
+                  </span>
+                );
+              })}
+            </p>
+          ))}
         </div>
       </div>
     </section>

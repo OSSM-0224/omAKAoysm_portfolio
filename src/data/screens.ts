@@ -36,7 +36,7 @@ export const MOBILE_APPS: MobileApp[] = [
     tech: ['Java', 'Android', 'Redux', 'MySQL Workbench', 'Flask', 'PlayStore'],
     screenshots: ['/screens/screen_page_ccms.webp'],
     playStoreUrl: 'https://play.google.com/store/apps/details?id=com.techvyassa.ccms1&hl=en_IN',
-    githubUrl: 'https://github.com/ommhatre',
+    githubUrl: '',
     accentColor: '#ff7900',
   },
   {
@@ -96,7 +96,7 @@ export const MOBILE_APPS: MobileApp[] = [
       'Material Design',
     ],
     screenshots: ['/screens/sos_home_page.webp'],
-    githubUrl: 'https://github.com/ommhatre/EmergencyApp',
+    githubUrl: 'https://github.com/OSSM-0224/Emergency_App',
     accentColor: '#ff3b00',
   },
 ];

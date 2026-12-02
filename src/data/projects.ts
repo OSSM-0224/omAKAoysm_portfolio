@@ -74,7 +74,8 @@ export const PROJECTS: Project[] = [
       "https://play.google.com/store/apps/details?id=com.techvyassa.ccms1&hl=en_IN",
     playStoreUrl:
       "https://play.google.com/store/apps/details?id=com.techvyassa.ccms1&hl=en_IN",
-    githubUrl: "https://github.com/ommhatre",
+    // Source is proprietary to Tech Vyassa, so there is no public repo.
+    githubUrl: "",
     accentColor: "#ff7900",
     image: "/web_screens/ccms_page.webp",
     gallery: [
@@ -167,8 +168,8 @@ export const PROJECTS: Project[] = [
       "100% Offline First-Aid",
       "Native Java 60FPS",
     ],
-    liveUrl: "https://github.com/ommhatre/EmergencyApp",
-    githubUrl: "https://github.com/ommhatre/EmergencyApp",
+    liveUrl: "https://github.com/OSSM-0224/Emergency_App",
+    githubUrl: "https://github.com/OSSM-0224/Emergency_App",
     accentColor: "#ff3b00",
     image: "/web_screens/sos.webp",
     gallery: [
@@ -209,10 +210,10 @@ export const PROJECTS: Project[] = [
     metrics: [
       "120+ Participating Schools",
       "8 Sporting Disciplines",
-      "Ready to Run Locally",
+      "Live Deployment",
     ],
-    liveUrl: "#",
-    githubUrl: "https://github.com/OSSM-0224/DSO-Navi-Mumbai-Fixtures",
+    liveUrl: "https://multisportfixtureprogram.vercel.app",
+    githubUrl: "https://github.com/OSSM-0224/dso",
     accentColor: "#ff7900",
     image: "/web_screens/dso_landingpage.webp",
     gallery: [
@@ -245,7 +246,8 @@ export const PROJECTS: Project[] = [
     ],
     metrics: ["In Development", "Donation Flow In Progress", "NGO Concept"],
     liveUrl: "#",
-    githubUrl: "https://github.com/OSSM-0224/Child-Dreams-Social-Foundation",
+    // No public repo for this build yet.
+    githubUrl: "",
     accentColor: "#ff7900",
     status: "In Development",
   },
@@ -261,7 +263,7 @@ export const PROJECTS: Project[] = [
     description:
       "High-performance dental clinic portal with Sanity Headless CMS, automated appointment booking, and programmatic SEO.",
     longDescription:
-      "Engineered for a prestigious dental healthcare practice. Combines dynamic Sanity CMS doctor profile schemas, interactive treatment guides, smile makeover before/after interactive sliders, and automated Google Calendar scheduling sync. Ready for deployment.",
+      "Engineered for a prestigious dental healthcare practice. Combines dynamic Sanity CMS doctor profile schemas, interactive treatment guides, smile makeover before/after interactive sliders, and automated Google Calendar scheduling sync. Deployed and live at uniquedentalcareclinic.com.",
     tags: [
       "React",
       "Vite",
@@ -276,10 +278,12 @@ export const PROJECTS: Project[] = [
       "Real-time appointment slot booking with doctor availability sync",
       "Lighthouse 98+ performance score with prerendered SEO pages",
     ],
-    metrics: ["Clinic Ready", "CMS Integrated", "SEO Optimized"],
-    liveUrl: "#",
-    githubUrl: "https://github.com/OSSM-0224/Unique-Dental-Care",
+    metrics: ["Live in Production", "CMS Integrated", "SEO Optimized"],
+    liveUrl: "https://uniquedentalcareclinic.com",
+    // Client source is private, so there is no public repo.
+    githubUrl: "",
     accentColor: "#ff7900",
+    status: "Live",
     image: "/web_screens/uniquedentalcare_landingpage.webp",
     gallery: [
       {
@@ -297,11 +301,11 @@ export const PROJECTS: Project[] = [
     category: "UI/UX & Client",
     filterCategories: ["UI/UX", "Client"],
     role: "Full-Stack Developer",
-    duration: "Client Project",
+    duration: "Ongoing Client Build",
     description:
-      "Dedicated orthodontic platform highlighting aligners, braces, smile corrections, and clinical outcomes for Dr. Tanvi and Dr. Piyush Patil.",
+      "In-development orthodontic platform covering aligners, braces, smile corrections, and clinical outcomes for Dr. Tanvi and Dr. Piyush Patil.",
     longDescription:
-      "A bespoke medical web application built for dual orthodontic specialists. Features comprehensive aligner simulation breakdowns, patient FAQs, child vs adult orthodontic timelines, patient reviews, and instant WhatsApp inquiry routing.",
+      "A bespoke medical web application being built for dual orthodontic specialists. Planned highlights include aligner simulation breakdowns, patient FAQs, child vs adult orthodontic timelines, patient reviews, and instant WhatsApp inquiry routing. Currently in development and not yet publicly deployed.",
     tags: ["React", "Vite", "TailwindCSS", "TypeScript", "WhatsApp API"],
     features: [
       "Aligners vs Conventional Braces interactive cost & timeline calculator",
@@ -310,13 +314,15 @@ export const PROJECTS: Project[] = [
       "Retina-ready high resolution clinical case gallery",
     ],
     metrics: [
-      "+80% Direct WhatsApp Inbound Leads",
-      "100% Mobile Fluidity",
-      "Top 3 Local SEO Rank",
+      "In Development",
+      "Mobile-First Build",
+      "WhatsApp Lead Flow",
     ],
-    liveUrl: "https://patil-orthodontics.in",
-    githubUrl: "https://github.com/ommhatre/patil-orthodontics-clinic",
+    liveUrl: "#",
+    // No public repo while the build is in progress.
+    githubUrl: "",
     accentColor: "#ff7900",
+    status: "In Development",
     image: "/web_screens/drpatiladvanceclinic_landingpage.webp",
     gallery: [
       {
@@ -334,11 +340,11 @@ export const PROJECTS: Project[] = [
     category: "MERN & Mobile PWA",
     filterCategories: ["MERN", "Mobile"],
     role: "Full-Stack Architect",
-    duration: "Production System",
+    duration: "Work in Progress",
     description:
       "Mobile-first housing society suite managing flat directories, gate visitors, parking allocations, maintenance billing, and multilingual notices.",
     longDescription:
-      "Comprehensive resident management ERP built for cooperative housing societies. Solves resident authentication, visitor gate check-ins, automated maintenance invoice generation with payment webhooks, parking slot maps, and administrative voting. Web app ready, needs proper integration and testing.",
+      "Comprehensive resident management ERP built for cooperative housing societies. Solves resident authentication, visitor gate check-ins, automated maintenance invoice generation with payment webhooks, parking slot maps, and administrative voting. A working demo is deployed, with final integration and testing still in progress.",
     tags: [
       "React",
       "Node.js",
@@ -354,10 +360,11 @@ export const PROJECTS: Project[] = [
       "Society notice board with push notification alerts",
       "Role-based admin/resident/guard access",
     ],
-    metrics: ["Web App Ready", "RBAC Implemented", "Needs Final Polish"],
-    liveUrl: "#",
-    githubUrl: "https://github.com/OSSM-0224/Society-Management-App",
+    metrics: ["Live Demo", "RBAC Implemented", "Final Polish"],
+    liveUrl: "https://sheetaldhara-chs-lg3k.vercel.app",
+    githubUrl: "https://github.com/OSSM-0224/sheetaldhara.chs",
     accentColor: "#ff7900",
+    status: "In Development",
     image: "/web_screens/sheetaldhara_landingpage.webp",
     gallery: [
       {
