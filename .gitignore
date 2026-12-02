@@ -6,3 +6,9 @@ coverage/
 *.log
 .env*
 !.env.example
+
+# Local generated resumes (not for GitHub)
+public/Om_Mhatre_Resume_Java_Developer_2026.pdf
+public/Om_Mhatre_Resume_React_Native_Developer_2026.pdf
+resume/om-mhatre-resume-java-developer-2026.html
+resume/om-mhatre-resume-react-native-developer-2026.html
