@@ -5,7 +5,7 @@ The resume is built from a single HTML file so it is easy to update.
 | File | Purpose |
 | --- | --- |
 | `om-mhatre-resume-2026.html` | Editable source (A4, print CSS) |
-| `../public/Om_Mhatre_Resume_2026_16-11-2026.pdf` | Latest rendered PDF |
+| `../public/Om_Mhatre_Resume_2026_02-12-2026.pdf` | Latest rendered PDF |
 
 The site's resume buttons read `resumeHref` from `src/data/contact.ts`. Update
 that constant whenever the PDF is renamed.
@@ -17,7 +17,7 @@ Edit the HTML, then render it with headless Edge:
 ```powershell
 & "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" `
   --headless=new --disable-gpu --no-pdf-header-footer `
-  --print-to-pdf="D:\OSS_program\omAKAoysm_portfolio\public\Om_Mhatre_Resume_2026_16-11-2026.pdf" `
+  --print-to-pdf="D:\OSS_program\omAKAoysm_portfolio\public\Om_Mhatre_Resume_2026_02-12-2026.pdf" `
   "file:///D:/OSS_program/omAKAoysm_portfolio/resume/om-mhatre-resume-2026.html"
 ```
 
