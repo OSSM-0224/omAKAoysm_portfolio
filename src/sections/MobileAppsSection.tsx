@@ -1,7 +1,7 @@
 import React, { useRef, useState } from "react";
 import { motion } from "framer-motion";
 import { MOBILE_APPS } from "../data/screens";
-import { DeferredPhone3D } from "../components/three/DeferredPhone3D";
+import { DeferredPhoneMockup } from "../components/three/DeferredPhoneMockup";
 import {
   ArrowUpRight,
   Download,
@@ -300,12 +300,12 @@ export const MobileAppsSection: React.FC = () => {
               </div>
 
               <div className="relative z-10 flex items-center justify-center pb-10 pt-11">
-                <DeferredPhone3D
-                  screenshotUrl={activeApp.screenshots[0]}
-                  accentColor={activeApp.accentColor}
-                  heightClassName="h-[clamp(390px,52vw,560px)]"
-                  className="mobile-preview-canvas"
-                />
+                <div className="h-[clamp(390px,52vw,560px)] w-full">
+                  <DeferredPhoneMockup
+                    apps={MOBILE_APPS}
+                    activeId={activeApp.id}
+                  />
+                </div>
               </div>
 
               <div className="pointer-events-none absolute inset-x-0 bottom-0 z-20 flex items-center justify-between gap-3 border-t border-white/10 px-4 py-3 font-mono text-[8px] uppercase tracking-[0.2em] text-[#7f7468]">
@@ -337,7 +337,7 @@ export const MobileAppsSection: React.FC = () => {
               <span>
                 Object {activeIndex} / {totalCount}
               </span>
-              <span>Texture: production build</span>
+              <span>Surface: live app</span>
             </div>
 
             <div className="mt-6 hidden grid-cols-2 gap-x-6 gap-y-3 border-t border-white/10 pt-4 font-mono text-[8px] uppercase tracking-[0.18em] lg:grid">
@@ -354,8 +354,8 @@ export const MobileAppsSection: React.FC = () => {
                 <span className="ml-2 text-[#c7beb3]">60 FPS</span>
               </div>
               <div>
-                <span className="text-[#6f675e]">Texture</span>
-                <span className="ml-2 text-[#c7beb3]">Live build</span>
+                <span className="text-[#6f675e]">Surface</span>
+                <span className="ml-2 text-[#c7beb3]">Live DOM</span>
               </div>
             </div>
           </div>
