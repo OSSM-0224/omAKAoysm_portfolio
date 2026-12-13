@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Om Mhatre - full-stack engineer working across web, mobile, and AI-integrated products."
+      content="Om Mhatre - full-stack developer building web, mobile, and AI-integrated products with React, Next.js, Node.js, and TypeScript."
     />
     <meta name="author" content="Om Mhatre" />
-    <title>Om Mhatre - Full-Stack Engineer</title>
+    <title>Om Mhatre - Full-Stack Developer</title>
     <style>
       :root {
         --ink: #111111;
@@ -33,8 +33,8 @@
         background: #ececec;
         color: var(--ink);
         font-family: "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif;
-        font-size: 8.8pt;
-        line-height: 1.45;
+        font-size: 8.5pt;
+        line-height: 1.38;
         -webkit-font-smoothing: antialiased;
         text-rendering: optimizeLegibility;
       }
@@ -52,34 +52,33 @@
       .page {
         position: relative;
         width: 210mm;
-        height: 297mm;
-        padding: 12mm 15mm 11mm;
+        min-height: 297mm;
+        padding: 9mm 13mm 7mm;
         margin: 0 auto;
         background: var(--paper);
-        overflow: hidden;
       }
 
       /* ---------- Header ---------- */
 
       .header {
-        padding-bottom: 3.2mm;
+        padding-bottom: 2.8mm;
         border-bottom: 0.9pt solid var(--ink);
       }
 
       .name {
         margin: 0;
         font-family: Georgia, "Times New Roman", serif;
-        font-size: 29pt;
+        font-size: 28pt;
         font-weight: 700;
         line-height: 1;
         letter-spacing: 0.005em;
       }
 
       .role {
-        margin: 2mm 0 0;
-        font-size: 8.2pt;
+        margin: 1.8mm 0 0;
+        font-size: 8pt;
         font-weight: 600;
-        letter-spacing: 0.1em;
+        letter-spacing: 0.09em;
         text-transform: uppercase;
         color: #333333;
       }
@@ -90,9 +89,9 @@
       }
 
       .contact {
-        margin-top: 2.6mm;
-        font-size: 7.7pt;
-        line-height: 1.55;
+        margin-top: 2.2mm;
+        font-size: 7.6pt;
+        line-height: 1.5;
         color: #444444;
       }
 
@@ -107,70 +106,50 @@
       /* ---------- Sections ---------- */
 
       section {
-        margin-top: 4.8mm;
+        margin-top: 3.8mm;
       }
 
       .section-title {
-        margin: 0 0 2.3mm;
-        padding-bottom: 1.3mm;
+        margin: 0 0 1.8mm;
+        padding-bottom: 1mm;
         border-bottom: 0.5pt solid var(--rule);
-        font-size: 7.4pt;
+        font-size: 8.2pt;
         font-weight: 700;
-        letter-spacing: 0.1em;
+        letter-spacing: 0.08em;
         line-height: 1.2;
         text-transform: uppercase;
         color: var(--ink);
       }
 
-      /* ---------- Summary ---------- */
-
-      .summary {
-        margin: 0;
-        font-size: 9.1pt;
-        line-height: 1.55;
-        color: var(--body);
-      }
-
-      .nowrap {
-        white-space: nowrap;
-      }
-
       /* ---------- Skills ---------- */
 
       .skills {
-        display: grid;
-        row-gap: 1.5mm;
         margin: 0;
       }
 
-      .skill-row {
-        display: grid;
-        grid-template-columns: 26mm 1fr;
-        column-gap: 4mm;
-      }
-
-      .skills dt {
+      .skills p {
         margin: 0;
-        padding-top: 0.45mm;
-        font-size: 6.9pt;
-        font-weight: 700;
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
-        color: var(--faint);
-      }
-
-      .skills dd {
-        margin: 0;
-        font-size: 8.6pt;
-        line-height: 1.4;
+        font-size: 8.4pt;
+        line-height: 1.38;
         color: var(--body);
+      }
+
+      .skills p + p {
+        margin-top: 1mm;
+      }
+
+      .skills .cat {
+        font-size: 7.3pt;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        color: var(--faint);
       }
 
       /* ---------- Entries ---------- */
 
       .entry + .entry,
       .project + .project {
-        margin-top: 3.2mm;
+        margin-top: 2.5mm;
       }
 
       .entry-head {
@@ -182,9 +161,9 @@
 
       .entry-title {
         margin: 0;
-        font-size: 9.4pt;
+        font-size: 9.3pt;
         font-weight: 700;
-        line-height: 1.3;
+        line-height: 1.28;
         color: var(--ink);
       }
 
@@ -215,34 +194,34 @@
       }
 
       .bullets {
-        margin: 1.2mm 0 0;
+        margin: 1mm 0 0;
         padding: 0;
         list-style: none;
       }
 
       .bullets li {
         padding-left: 3.8mm;
-        background-image: radial-gradient(circle, #777777 0.58mm, transparent 0.62mm);
-        background-size: 1.3mm 1.3mm;
-        background-position: 0 1.2mm;
-        background-repeat: no-repeat;
-        font-size: 8.7pt;
-        line-height: 1.43;
+        text-indent: -3.8mm;
+        font-size: 8.5pt;
+        line-height: 1.4;
         color: var(--body);
-        -webkit-print-color-adjust: exact;
-        print-color-adjust: exact;
+      }
+
+      .bullets li::before {
+        content: "- ";
+        color: #777777;
       }
 
       .bullets li + li {
-        margin-top: 0.65mm;
+        margin-top: 0.45mm;
       }
 
       /* ---------- Projects ---------- */
 
       .stack {
-        margin: 0.7mm 0 0;
-        font-size: 7.7pt;
-        line-height: 1.35;
+        margin: 0.5mm 0 0;
+        font-size: 7.6pt;
+        line-height: 1.32;
         color: var(--faint);
       }
 
@@ -258,15 +237,15 @@
       /* ---------- Education ---------- */
 
       .lead {
-        margin: 1.1mm 0 0;
-        font-size: 8.4pt;
-        line-height: 1.45;
+        margin: 0.9mm 0 0;
+        font-size: 8.3pt;
+        line-height: 1.38;
         color: #444444;
       }
 
       .lead b {
         margin-right: 1.8mm;
-        font-size: 6.8pt;
+        font-size: 6.9pt;
         font-weight: 700;
         letter-spacing: 0.08em;
         text-transform: uppercase;
@@ -323,8 +302,8 @@
       <header class="header">
         <h1 class="name">Om Mhatre</h1>
         <p class="role">
-          Full-Stack Engineer <span class="sep">|</span> Web, Mobile &amp; AI
-          Integration
+          Full-Stack Developer <span class="sep">|</span> React, Node.js,
+          TypeScript &amp; AI Integration
         </p>
         <div class="contact">
           <p>
@@ -347,54 +326,38 @@
         </div>
       </header>
 
-      <section aria-labelledby="summary-title">
-        <h2 class="section-title" id="summary-title">Summary</h2>
-        <p class="summary">
-          Full-stack engineer building web, mobile, and AI-integrated products.
-          Shipped a Google Play app with 100+ downloads, a
-          <span class="nowrap">tele-health</span> suite secured with
-          <span class="nowrap">AES-256</span> encryption, and client platforms for healthcare,
-          sports, and nonprofit organizations. Owns delivery end to end, from
-          architecture and data modelling through UI, API integration, and
-          release.
-        </p>
-      </section>
-
-      <section aria-labelledby="skills-title">
-        <h2 class="section-title" id="skills-title">Skills</h2>
-        <dl class="skills">
-          <div class="skill-row">
-            <dt>Languages</dt>
-            <dd>TypeScript, JavaScript, Java, Python, C++, SQL</dd>
-          </div>
-          <div class="skill-row">
-            <dt>Frontend</dt>
-            <dd>
-              React 19, Next.js, React Native, Tailwind CSS, Redux Toolkit,
-              Three.js / R3F, GSAP
-            </dd>
-          </div>
-          <div class="skill-row">
-            <dt>Backend</dt>
-            <dd>
-              Node.js, Express, REST APIs, Flask / FastAPI, Socket.io, Firebase
-            </dd>
-          </div>
-          <div class="skill-row">
-            <dt>Data &amp; AI</dt>
-            <dd>MongoDB, MySQL, Pinecone, Mistral AI, RAG pipelines, Sanity CMS</dd>
-          </div>
-          <div class="skill-row">
-            <dt>Cloud &amp; Tools</dt>
-            <dd>
-              AWS ECS, Docker, Vercel, Cloudflare Pages, Git / GitHub, Figma
-            </dd>
-          </div>
-        </dl>
-      </section>
-
       <section aria-labelledby="experience-title">
         <h2 class="section-title" id="experience-title">Experience</h2>
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3 class="entry-title">
+              Freelance Full-Stack Developer<span class="comma">,</span>
+              <span class="org">Self-Employed</span>
+            </h3>
+            <span class="date">01/2025 - 12/2026</span>
+          </div>
+          <ul class="bullets">
+            <li>
+              Shipped responsive, mobile-first client platforms with React 19,
+              Next.js, TypeScript, HTML5, and CSS3.
+            </li>
+            <li>
+              Built REST APIs with Node.js, Express, Python, Flask, and FastAPI;
+              modelled SQL/MongoDB data, added JWT auth, and tested with
+              Postman.
+            </li>
+            <li>
+              Created a 3D jersey-brand site with React, Three.js / R3F, GSAP,
+              Tailwind CSS, and Vite; optimized performance and Core Web
+              Vitals.
+            </li>
+            <li>
+              Deployed on Vercel, Cloudflare Pages, and AWS ECS with Docker and
+              Git / GitHub CI/CD; used Figma and Sanity CMS.
+            </li>
+          </ul>
+        </article>
 
         <article class="entry">
           <div class="entry-head">
@@ -402,17 +365,21 @@
               Android Developer Intern<span class="comma">,</span>
               <span class="org">Tech Vyassa</span>
             </h3>
-            <span class="date">2025</span>
+            <span class="date">01/2025 - 12/2025</span>
           </div>
           <ul class="bullets">
             <li>
-              Shipped CCMS, a canteen coupon Android app, to Google Play (100+
-              downloads); built role-based authentication and one-time QR coupon
-              generation with Flask and MySQL.
+              Shipped CCMS Android app to Google Play (100+ downloads) with
+              Java, Flask, MySQL, and one-time QR coupon auth.
             </li>
             <li>
-              Delivered an admin dashboard for live order tracking, wallet
-              reconciliation, and cafeteria usage analytics.
+              Built a web admin panel with HTML5, CSS3, and JavaScript for
+              live orders, wallets, and analytics dashboards.
+            </li>
+            <li>
+              Automated coupon validation and Python reporting workflows,
+              reducing manual reconciliation for cafeteria staff in an Agile
+              team.
             </li>
           </ul>
         </article>
@@ -423,12 +390,20 @@
               SEO Analyst<span class="comma">,</span>
               <span class="org">Netweaver Technovations</span>
             </h3>
-            <span class="date">2024</span>
+            <span class="date">01/2024 - 12/2024</span>
           </div>
           <ul class="bullets">
             <li>
-              Improved organic rankings through on-page and off-page SEO;
-              automated recurring reporting workflows in Python.
+              Improved organic rankings through on-page SEO, semantic HTML5,
+              metadata, and Core Web Vitals fixes.
+            </li>
+            <li>
+              Ran off-page SEO and content optimization for client campaigns,
+              tracking keyword performance and backlink quality.
+            </li>
+            <li>
+              Automated recurring reporting in Python and spreadsheets, cutting
+              manual effort and improving data accuracy.
             </li>
           </ul>
         </article>
@@ -439,89 +414,34 @@
               Design Intern<span class="comma">,</span>
               <span class="org">Hopen.co.in</span>
             </h3>
-            <span class="date">2024</span>
+            <span class="date">01/2024 - 12/2024</span>
           </div>
           <ul class="bullets">
             <li>
-              Produced UI assets and branding creatives for web and social
-              campaigns.
+              Produced UI assets, wireframes, and design systems in Figma for
+              web and social campaigns.
+            </li>
+            <li>
+              Designed branding creatives and campaign visuals with consistent
+              cross-channel styling.
+            </li>
+            <li>
+              Handed off specs to developers and QA'd responsive,
+              pixel-accurate UI builds.
             </li>
           </ul>
         </article>
       </section>
 
       <section aria-labelledby="projects-title">
-        <h2 class="section-title" id="projects-title">Selected Projects</h2>
-
-        <article class="project">
-          <div class="entry-head">
-            <h3 class="entry-title">
-              RAG Pipeline for Traffic-Rule Documents
-            </h3>
-            <span class="date">2026</span>
-          </div>
-          <p class="stack">
-            Node.js <span class="dot">/</span> pdf.js
-            <span class="dot">/</span> Mistral Embed
-            <span class="dot">/</span> Pinecone
-            <span class="dot">/</span>
-            <a
-              href="https://github.com/OSSM-0224/Js/tree/main/backend/AI%20Integration/RAG"
-              >GitHub</a
-            >
-          </p>
-          <ul class="bullets">
-            <li>
-              Built a layout-aware Retrieval-Augmented Generation (RAG)
-              pipeline for Indian traffic-rule PDFs: positional text
-              extraction, heading and table reconstruction, Devanagari-safe
-              cleaning, and heading-scoped semantic chunking.
-            </li>
-            <li>
-              Embedded chunks with mistral-embed into a
-              <span class="nowrap">1,024-dimension</span> Pinecone vector index
-              and added a context-only LLM retrieval demo; scanned or
-              glyph-corrupt pages are flagged for OCR instead of being embedded
-              as unreliable text.
-            </li>
-          </ul>
-        </article>
-
-        <article class="project">
-          <div class="entry-head">
-            <h3 class="entry-title">
-              Amrutam Pharma ERP &amp; Tele-Consult
-            </h3>
-            <span class="date">2026</span>
-          </div>
-          <p class="stack">
-            React Native <span class="dot">/</span> TypeScript
-            <span class="dot">/</span> Redux Toolkit
-            <span class="dot">/</span> Zego Cloud
-          </p>
-          <ul class="bullets">
-            <li>
-              Built a pharmaceutical distribution and
-              <span class="nowrap">tele-health</span> suite with encrypted
-              <span class="nowrap">doctor-patient</span> video consultations and
-              an <span class="nowrap">offline-first</span> Redux Toolkit sync
-              layer.
-            </li>
-            <li>
-              Secured patient records with hardware-backed
-              <span class="nowrap">AES-256</span> encryption; implemented
-              multi-stage prescription tracking and validated medical order
-              forms.
-            </li>
-          </ul>
-        </article>
+        <h2 class="section-title" id="projects-title">Projects</h2>
 
         <article class="project">
           <div class="entry-head">
             <h3 class="entry-title">
               Multi-Sport Tournament Platform - DSO Navi Mumbai
             </h3>
-            <span class="date">2026</span>
+            <span class="date">01/2026 - 12/2026</span>
           </div>
           <p class="stack">
             Next.js <span class="dot">/</span> TypeScript
@@ -532,19 +452,112 @@
           </p>
           <ul class="bullets">
             <li>
-              Architected and shipped the District Sports Office tournament
-              platform for 120+ schools across 8 sports, automating single and
-              double-elimination brackets and multi-venue scheduling to
-              eliminate fixture clashes.
+              Architected and shipped the DSO Navi Mumbai platform for 120+
+              schools across 8 sports, automating brackets and multi-venue
+              scheduling.
             </li>
             <li>
-              Engineered role-based scorer and public fan portals with
-              cookie-based JWT auth, live medal tallies, and
-              government-standard results exports, replacing manual
-              scorekeeping for district officials.
+              Built scorer and fan portals with JWT auth, Zod-validated forms,
+              live medal tallies, and role-based access.
+            </li>
+            <li>
+              Delivered responsive dashboards and results exports with React 19,
+              Next.js, TypeScript, Tailwind CSS, and CSS3; data in MongoDB.
             </li>
           </ul>
         </article>
+
+        <article class="project">
+          <div class="entry-head">
+            <h3 class="entry-title">
+              Amrutam Pharma ERP &amp; Tele-Consult
+            </h3>
+            <span class="date">01/2026 - 12/2026</span>
+          </div>
+          <p class="stack">
+            React Native <span class="dot">/</span> TypeScript
+            <span class="dot">/</span> Redux Toolkit
+            <span class="dot">/</span> Zego Cloud
+          </p>
+          <ul class="bullets">
+            <li>
+              Built a pharma and tele-health suite with React Native,
+              TypeScript, Redux Toolkit, Zego Cloud, and encrypted video.
+            </li>
+            <li>
+              Added offline-first Redux sync and AES-256 storage for patient
+              records, prescriptions, and multi-stage order tracking.
+            </li>
+            <li>
+              Validated medical order forms with role-based workflows and
+              shipped Android builds via Git / GitHub.
+            </li>
+          </ul>
+        </article>
+
+        <article class="project">
+          <div class="entry-head">
+            <h3 class="entry-title">
+              RAG Pipeline for Traffic-Rule Documents
+            </h3>
+            <span class="date">01/2026 - 12/2026</span>
+          </div>
+          <p class="stack">
+            Node.js <span class="dot">/</span> pdf.js
+            <span class="dot">/</span> Mistral AI
+            <span class="dot">/</span> Pinecone
+            <span class="dot">/</span>
+            <a
+              href="https://github.com/OSSM-0224/Js/tree/main/backend/AI%20Integration/RAG"
+              >GitHub</a
+            >
+          </p>
+          <ul class="bullets">
+            <li>
+              Built a layout-aware RAG pipeline for traffic-rule PDFs with
+              positional extraction and Devanagari-safe cleaning.
+            </li>
+            <li>
+              Added heading-scoped semantic chunking and Mistral AI embeddings
+              in a 1,024-dimension Pinecone index.
+            </li>
+            <li>
+              Shipped a context-only LLM retrieval demo and flagged scanned
+              pages for OCR; documented usage on GitHub.
+            </li>
+          </ul>
+        </article>
+      </section>
+
+      <section aria-labelledby="skills-title">
+        <h2 class="section-title" id="skills-title">Skills</h2>
+        <div class="skills">
+          <p>
+            <span class="cat">Programming Languages:</span> TypeScript,
+            JavaScript, Java, Python, SQL, HTML5, CSS3
+          </p>
+          <p>
+            <span class="cat">Data Science:</span> RAG pipeline, Mistral AI
+            embeddings, Pinecone, semantic chunking, OCR
+          </p>
+          <p>
+            <span class="cat">Data Visualization:</span> analytics dashboards,
+            live medal tallies, Three.js / R3F, GSAP
+          </p>
+          <p>
+            <span class="cat">Databases:</span> MongoDB, MySQL, Sanity CMS
+          </p>
+          <p>
+            <span class="cat">Tools:</span> Git / GitHub, Docker, AWS ECS,
+            Vercel, Cloudflare Pages, Vite, Figma, Postman, JWT, REST APIs,
+            CI/CD, Agile
+          </p>
+          <p>
+            <span class="cat">Frameworks &amp; Libraries:</span> React 19,
+            Next.js, React Native, Node.js, Express, Flask, FastAPI, Tailwind
+            CSS, Redux Toolkit, Zod
+          </p>
+        </div>
       </section>
 
       <section aria-labelledby="education-title">
@@ -557,7 +570,7 @@
                 >Pillai College of Arts, Commerce and Science</span
               >
             </h3>
-            <span class="date">2022 - 2025</span>
+            <span class="date">08/2022 - 05/2025</span>
           </div>
           <p class="lead">
             <b>Leadership</b>Creative Head, Tech Alegira &amp; BitFest - led
